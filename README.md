@@ -45,8 +45,8 @@ Other connections:
 ## Software requirements
 
 - Arduino IDE
-- [Arduino core for ESP32](https://github.com/espressif/arduino-esp32) 4.0.0 (provides `ESP_I2S.h`)
-- [ESP32-A2DP](https://github.com/pschatzmann/ESP32-A2DP) 1.8.12 by Phil Schatzmann
+- [Arduino core for ESP32](https://github.com/espressif/arduino-esp32) 3.x (provides `ESP_I2S.h`)
+- [ESP32-A2DP](https://github.com/pschatzmann/ESP32-A2DP) by Phil Schatzmann
 
 ## Build and upload
 

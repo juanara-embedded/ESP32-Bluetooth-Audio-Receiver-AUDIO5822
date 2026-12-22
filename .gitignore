@@ -1,0 +1,14 @@
+# Build output
+build/
+*.bin
+*.elf
+*.map
+
+# Editors and OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# draw.io temporary files
+*.bkp
+*.dtmp
