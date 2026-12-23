@@ -80,7 +80,9 @@ Other connections:
 | I2C and I2S pins | `Pins.h` | See wiring table |
 
 ## Firmware structure
+
 See the [firmware documentation](firmware/README.md) for details.
+
 | File | Responsibility |
 |---|---|
 | `ESP32-TAS5822-Bluetooth.ino` | Startup sequence |
