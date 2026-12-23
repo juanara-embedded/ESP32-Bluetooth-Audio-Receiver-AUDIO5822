@@ -6,6 +6,10 @@ Pair your phone or computer with `ESP32_AUDIO`, play any audio, and hear it thro
 
 > This repository contains the **application**. Schematics, PCB, BOM and manufacturing files are in the [AUDIO5822 hardware repository](https://github.com/juanara-embedded/AUDIO5822).
 
+## Demo
+
+[Video de prueba de audio](test/demo_AUDIO5822.mp4)
+
 ## System overview
 
 ![System block diagram](hardware/documentation/ESP32_BLUETOOTH_AUDIO5822.png)
